@@ -1,0 +1,5213 @@
+{
+  "source": "INPHIC YU_SetupV2.2.11.exe / smurfs-go_INPHIC-V2",
+  "vid": "32c2",
+  "pid": "0027",
+  "report_id": 14,
+  "models": {
+    "0x00710102": {
+      "id": "0x00710102",
+      "name": "A1",
+      "type": "Mouse",
+      "firmware_id": "0x00710102",
+      "firmware_version": "0xEC02",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 16
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 32
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 48
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 64
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 96
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {},
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {
+        "DPILEDEnable": false
+      },
+      "advance_extra": {
+        "SilentAltitude": false,
+        "UltralowDelay": false
+      }
+    },
+    "0x00710107": {
+      "id": "0x00710107",
+      "name": "A9",
+      "type": "Mouse",
+      "firmware_id": "0x00710107",
+      "firmware_version": "0xEB02",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 16
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 32
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 48
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 64
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 96
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {
+        "1": {
+          "name": "关闭灯光",
+          "lang": "mouse_le_1",
+          "config": 0,
+          "more_color": null
+        },
+        "2": {
+          "name": "闪烁模式",
+          "lang": "mouse_le_3",
+          "config": 11,
+          "more_color": null
+        },
+        "3": {
+          "name": "呼吸模式",
+          "lang": "mouse_le_4",
+          "config": 11,
+          "more_color": null
+        },
+        "4": {
+          "name": "霓虹模式",
+          "lang": "mouse_le_5",
+          "config": 3,
+          "more_color": null
+        },
+        "5": {
+          "name": "常亮模式",
+          "lang": "mouse_le_2",
+          "config": 9,
+          "more_color": 4
+        }
+      },
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {},
+      "advance_extra": {
+        "SilentAltitude": false,
+        "UltralowDelay": false
+      }
+    },
+    "0x00710252": {
+      "id": "0x00710252",
+      "name": "A9 二代",
+      "type": "Mouse",
+      "firmware_id": "0x00710252",
+      "firmware_version": "0xE502",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 16
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 32
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 48
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 64
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 96
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {},
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {
+        "DPILEDEnable": false
+      },
+      "advance_extra": {
+        "SilentAltitude": false,
+        "UltralowDelay": false
+      }
+    },
+    "0x00710469": {
+      "id": "0x00710469",
+      "name": "A11 V2",
+      "type": "Mouse",
+      "firmware_id": "0x00710469",
+      "firmware_version": "0xE102",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 16
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 32
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 48
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 64
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 96
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {},
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {
+        "DPILEDEnable": false
+      },
+      "advance_extra": {
+        "SilentAltitude": false,
+        "UltralowDelay": false
+      }
+    },
+    "0x00710170": {
+      "id": "0x00710170",
+      "name": "DR01",
+      "type": "Mouse",
+      "firmware_id": "0x00710170",
+      "firmware_version": "0xE602",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 16
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 32
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 48
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 64
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 96
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {},
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {
+        "DPILEDEnable": false
+      },
+      "advance_extra": {
+        "SilentAltitude": false,
+        "UltralowDelay": false
+      }
+    },
+    "0x00710116": {
+      "id": "0x00710116",
+      "name": "DR5",
+      "type": "Mouse",
+      "firmware_id": "0x00710116",
+      "firmware_version": "0xE802",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 16
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 32
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 48
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 64
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 96
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {},
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {
+        "DPILEDEnable": false
+      },
+      "advance_extra": {
+        "SilentAltitude": false,
+        "UltralowDelay": false
+      }
+    },
+    "0x00710171": {
+      "id": "0x00710171",
+      "name": "DR6",
+      "type": "Mouse",
+      "firmware_id": "0x00710171",
+      "firmware_version": "0xE902",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 16
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 32
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 48
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 64
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 96
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {},
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {
+        "DPILEDEnable": false
+      },
+      "advance_extra": {
+        "SilentAltitude": false,
+        "UltralowDelay": false
+      }
+    },
+    "0x00710354": {
+      "id": "0x00710354",
+      "name": "DR6 PRO",
+      "type": "Mouse",
+      "firmware_id": "0x00710354",
+      "firmware_version": "0xE202",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 16
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 32
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 48
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 64
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 96
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {},
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {
+        "DPILEDEnable": false
+      },
+      "advance_extra": {
+        "SilentAltitude": false,
+        "UltralowDelay": false
+      }
+    },
+    "0x00710185": {
+      "id": "0x00710185",
+      "name": "DR8",
+      "type": "Mouse",
+      "firmware_id": "0x00710185",
+      "firmware_version": "0xE602",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 16
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 32
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 48
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 64
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 96
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {},
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {
+        "DPILEDEnable": false
+      },
+      "advance_extra": {
+        "SilentAltitude": false,
+        "UltralowDelay": false
+      }
+    },
+    "0x00710223": {
+      "id": "0x00710223",
+      "name": "F8",
+      "type": "Mouse",
+      "firmware_id": "0x00710223",
+      "firmware_version": "0xE402",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 16
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 32
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 48
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 64
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 96
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {},
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {
+        "DPILEDEnable": false
+      },
+      "advance_extra": {
+        "SilentAltitude": false,
+        "UltralowDelay": false
+      }
+    },
+    "0x00710101": {
+      "id": "0x00710101",
+      "name": "F9",
+      "type": "Mouse",
+      "firmware_id": "0x00710101",
+      "firmware_version": "0xEC02",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 16
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 32
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 48
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 64
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 96
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {},
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {
+        "DPILEDEnable": false
+      },
+      "advance_extra": {
+        "SilentAltitude": false,
+        "UltralowDelay": false
+      }
+    },
+    "0x00710343": {
+      "id": "0x00710343",
+      "name": "F9歼20主题版",
+      "type": "Mouse",
+      "firmware_id": "0x00710343",
+      "firmware_version": "0xE202",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 16
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 32
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 48
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 64
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 96
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {},
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {
+        "DPILEDEnable": false
+      },
+      "advance_extra": {
+        "SilentAltitude": false,
+        "UltralowDelay": false
+      }
+    },
+    "0x00710305": {
+      "id": "0x00710305",
+      "name": "IN6 V3",
+      "type": "Mouse",
+      "firmware_id": "0x00710305",
+      "firmware_version": "0xE702",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 8
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 16
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 24
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 32
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 48
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {},
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {
+        "FullColor": false
+      },
+      "advance_extra": {
+        "SilentAltitude": false
+      }
+    },
+    "0x00710407": {
+      "id": "0x00710407",
+      "name": "IN6 V4",
+      "type": "Mouse",
+      "firmware_id": "0x00710407",
+      "firmware_version": "0xE202",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 8
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 16
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 24
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 32
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 48
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {},
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {
+        "FullColor": false
+      },
+      "advance_extra": {
+        "SilentAltitude": false
+      }
+    },
+    "0x00710289": {
+      "id": "0x00710289",
+      "name": "IN6 PRO",
+      "type": "Mouse",
+      "firmware_id": "0x00710289",
+      "firmware_version": "0xE802",
+      "sensor": "",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 8
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 16
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 24
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 32
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 48
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {},
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {},
+      "advance_extra": {},
+      "warning": "config.json unavailable (UnicodeDecodeError); values derived from profile"
+    },
+    "0x00710288": {
+      "id": "0x00710288",
+      "name": "IN7",
+      "type": "Mouse",
+      "firmware_id": "0x00710288",
+      "firmware_version": "0xE902",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 8
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 16
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 24
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 32
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 48
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {
+        "1": {
+          "name": "关闭灯光",
+          "lang": "mouse_le_1",
+          "config": 0,
+          "more_color": null
+        },
+        "2": {
+          "name": "闪烁模式",
+          "lang": "mouse_le_3",
+          "config": 11,
+          "more_color": null
+        },
+        "3": {
+          "name": "呼吸模式",
+          "lang": "mouse_le_4",
+          "config": 11,
+          "more_color": null
+        },
+        "4": {
+          "name": "霓虹模式",
+          "lang": "mouse_le_5",
+          "config": 3,
+          "more_color": null
+        },
+        "5": {
+          "name": "常亮模式",
+          "lang": "mouse_le_2",
+          "config": 9,
+          "more_color": 4
+        }
+      },
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {
+        "FullColor": false
+      },
+      "advance_extra": {
+        "SilentAltitude": false
+      }
+    },
+    "0x00710372": {
+      "id": "0x00710372",
+      "name": "IN7 PRO",
+      "type": "Mouse",
+      "firmware_id": "0x00710372",
+      "firmware_version": "0xE602",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 8
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 16
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 24
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 32
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 48
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {
+        "1": {
+          "name": "关闭灯光",
+          "lang": "mouse_le_1",
+          "config": 0,
+          "more_color": null
+        },
+        "2": {
+          "name": "闪烁模式",
+          "lang": "mouse_le_3",
+          "config": 11,
+          "more_color": null
+        },
+        "3": {
+          "name": "呼吸模式",
+          "lang": "mouse_le_4",
+          "config": 11,
+          "more_color": null
+        },
+        "4": {
+          "name": "霓虹模式",
+          "lang": "mouse_le_5",
+          "config": 3,
+          "more_color": null
+        },
+        "5": {
+          "name": "常亮模式",
+          "lang": "mouse_le_2",
+          "config": 9,
+          "more_color": 4
+        }
+      },
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {
+        "FullColor": false
+      },
+      "advance_extra": {
+        "SilentAltitude": false
+      }
+    },
+    "0x00710004": {
+      "id": "0x00710004",
+      "name": "IN10",
+      "type": "Mouse",
+      "firmware_id": "0x00710004",
+      "firmware_version": "0xE502",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 16
+        },
+        {
+          "level": 2,
+          "dpi": 1200,
+          "value": 24
+        },
+        {
+          "level": 3,
+          "dpi": 1600,
+          "value": 32
+        },
+        {
+          "level": 4,
+          "dpi": 2400,
+          "value": 48
+        },
+        {
+          "level": 5,
+          "dpi": 3200,
+          "value": 64
+        },
+        {
+          "level": 6,
+          "dpi": 4000,
+          "value": 80
+        },
+        {
+          "level": 7,
+          "dpi": 5000,
+          "value": 100
+        },
+        {
+          "level": 8,
+          "dpi": 6400,
+          "value": 128
+        }
+      ],
+      "led_modes": {
+        "0": {
+          "name": "空闲模式",
+          "lang": "mouse_le_0",
+          "config": null,
+          "more_color": null
+        },
+        "1": {
+          "name": "关闭灯光",
+          "lang": "mouse_le_1",
+          "config": null,
+          "more_color": null
+        },
+        "2": {
+          "name": "常亮模式",
+          "lang": "mouse_le_2",
+          "config": null,
+          "more_color": null
+        },
+        "3": {
+          "name": "闪烁模式",
+          "lang": "mouse_le_3",
+          "config": null,
+          "more_color": null
+        },
+        "4": {
+          "name": "呼吸模式",
+          "lang": "mouse_le_4",
+          "config": null,
+          "more_color": null
+        },
+        "5": {
+          "name": "霓虹模式",
+          "lang": "mouse_le_5",
+          "config": null,
+          "more_color": null
+        }
+      },
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1200,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 1600,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 2400,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 3200,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 4000,
+            "Color": "#00ffff"
+          },
+          {
+            "Open": true,
+            "Level": 7,
+            "DPI": 5000,
+            "Color": "#ffffff"
+          },
+          {
+            "Open": true,
+            "Level": 8,
+            "DPI": 6400,
+            "Color": "#ffaa00"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {},
+      "advance_extra": {}
+    },
+    "0x00710100": {
+      "id": "0x00710100",
+      "name": "INX SE",
+      "type": "Mouse",
+      "firmware_id": "0x00710100",
+      "firmware_version": "0xEE02",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 8
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 16
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 24
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 32
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 48
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {},
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {
+        "FullColor": false
+      },
+      "advance_extra": {
+        "SilentAltitude": false
+      }
+    },
+    "0x00710207": {
+      "id": "0x00710207",
+      "name": "M1",
+      "type": "Mouse",
+      "firmware_id": "0x00710207",
+      "firmware_version": "0xE302",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 16
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 32
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 48
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 64
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 96
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {},
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {
+        "DPILEDEnable": false
+      },
+      "advance_extra": {
+        "SilentAltitude": false,
+        "UltralowDelay": false
+      }
+    },
+    "0x00710208": {
+      "id": "0x00710208",
+      "name": "M1",
+      "type": "Mouse",
+      "firmware_id": "0x00710208",
+      "firmware_version": "0xE302",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 16
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 32
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 48
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 64
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 96
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {},
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {
+        "DPILEDEnable": false
+      },
+      "advance_extra": {
+        "SilentAltitude": false,
+        "UltralowDelay": false
+      }
+    },
+    "0x00710183": {
+      "id": "0x00710183",
+      "name": "M1 二代",
+      "type": "Mouse",
+      "firmware_id": "0x00710183",
+      "firmware_version": "0xE502",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 16
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 32
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 48
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 64
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 96
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {},
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {
+        "DPILEDEnable": false
+      },
+      "advance_extra": {
+        "SilentAltitude": false,
+        "UltralowDelay": false
+      }
+    },
+    "0x00710417": {
+      "id": "0x00710417",
+      "name": "",
+      "type": "Mouse",
+      "firmware_id": "0x00710417",
+      "firmware_version": "0xE902",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 16
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 32
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 48
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 64
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 96
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {},
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {
+        "DPILEDEnable": false
+      },
+      "advance_extra": {
+        "SilentAltitude": false,
+        "UltralowDelay": false,
+        "MoveWakeUp": false
+      }
+    },
+    "0x00710184": {
+      "id": "0x00710184",
+      "name": "M1 PRO",
+      "type": "Mouse",
+      "firmware_id": "0x00710184",
+      "firmware_version": "0xE502",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 16
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 32
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 48
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 64
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 96
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {},
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {
+        "DPILEDEnable": false
+      },
+      "advance_extra": {
+        "SilentAltitude": false,
+        "UltralowDelay": false
+      }
+    },
+    "0x00710433": {
+      "id": "0x00710433",
+      "name": "M1 PRO V3",
+      "type": "Mouse",
+      "firmware_id": "0x00710433",
+      "firmware_version": "0xE602",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 16
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 32
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 48
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 64
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 96
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {},
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {
+        "DPILEDEnable": false
+      },
+      "advance_extra": {
+        "SilentAltitude": false,
+        "UltralowDelay": false,
+        "MoveWakeUp": false
+      }
+    },
+    "0x00710413": {
+      "id": "0x00710413",
+      "name": "M1 PRO V4",
+      "type": "Mouse",
+      "firmware_id": "0x00710413",
+      "firmware_version": "0xE402",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 16
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 32
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 48
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 64
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 96
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {},
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {
+        "DPILEDEnable": false
+      },
+      "advance_extra": {
+        "SilentAltitude": false,
+        "UltralowDelay": false
+      }
+    },
+    "0x00710414": {
+      "id": "0x00710414",
+      "name": "M1 PRO V4",
+      "type": "Mouse",
+      "firmware_id": "0x00710414",
+      "firmware_version": "0xE602",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 16
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 32
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 48
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 64
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 96
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {},
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {
+        "DPILEDEnable": false
+      },
+      "advance_extra": {
+        "SilentAltitude": false,
+        "UltralowDelay": false,
+        "MoveWakeUp": false
+      }
+    },
+    "0x00710221": {
+      "id": "0x00710221",
+      "name": "M2",
+      "type": "Mouse",
+      "firmware_id": "0x00710221",
+      "firmware_version": "0xE302",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 8
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 16
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 24
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 32
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 48
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {},
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {
+        "DPILEDEnable": false
+      },
+      "advance_extra": {
+        "SilentAltitude": false
+      }
+    },
+    "0x00710182": {
+      "id": "0x00710182",
+      "name": "M8",
+      "type": "Mouse",
+      "firmware_id": "0x00710182",
+      "firmware_version": "0xE502",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 16
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 32
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 48
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 64
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 96
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {},
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {
+        "DPILEDEnable": false
+      },
+      "advance_extra": {
+        "SilentAltitude": false,
+        "UltralowDelay": false
+      }
+    },
+    "0x00710209": {
+      "id": "0x00710209",
+      "name": "",
+      "type": "Mouse",
+      "firmware_id": "0x00710209",
+      "firmware_version": "0xE802",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 16
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 32
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 48
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 64
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 96
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {},
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {
+        "DPILEDEnable": false
+      },
+      "advance_extra": {
+        "SilentAltitude": false,
+        "UltralowDelay": false
+      }
+    },
+    "0x00710222": {
+      "id": "0x00710222",
+      "name": "M9",
+      "type": "Mouse",
+      "firmware_id": "0x00710222",
+      "firmware_version": "0xE702",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 16
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 32
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 48
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 64
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 96
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {},
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {
+        "DPILEDEnable": false
+      },
+      "advance_extra": {
+        "SilentAltitude": false,
+        "UltralowDelay": false
+      }
+    },
+    "0x00710189": {
+      "id": "0x00710189",
+      "name": "X2",
+      "type": "Mouse",
+      "firmware_id": "0x00710189",
+      "firmware_version": "0xE602",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 16
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 32
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 48
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 64
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 96
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {
+        "1": {
+          "name": "关闭灯光",
+          "lang": "mouse_le_1",
+          "config": 0,
+          "more_color": null
+        },
+        "2": {
+          "name": "闪烁模式",
+          "lang": "mouse_le_3",
+          "config": 11,
+          "more_color": null
+        },
+        "3": {
+          "name": "呼吸模式",
+          "lang": "mouse_le_4",
+          "config": 11,
+          "more_color": null
+        },
+        "4": {
+          "name": "霓虹模式",
+          "lang": "mouse_le_5",
+          "config": 3,
+          "more_color": null
+        },
+        "5": {
+          "name": "常亮模式",
+          "lang": "mouse_le_2",
+          "config": 9,
+          "more_color": 4
+        }
+      },
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {},
+      "advance_extra": {
+        "SilentAltitude": false,
+        "UltralowDelay": false
+      }
+    },
+    "0x00710106": {
+      "id": "0x00710106",
+      "name": "X9",
+      "type": "Mouse",
+      "firmware_id": "0x00710106",
+      "firmware_version": "0xEB02",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 16
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 32
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 48
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 64
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 96
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {
+        "1": {
+          "name": "关闭灯光",
+          "lang": "mouse_le_1",
+          "config": 0,
+          "more_color": null
+        },
+        "2": {
+          "name": "闪烁模式",
+          "lang": "mouse_le_3",
+          "config": 11,
+          "more_color": null
+        },
+        "3": {
+          "name": "呼吸模式",
+          "lang": "mouse_le_4",
+          "config": 11,
+          "more_color": null
+        },
+        "4": {
+          "name": "霓虹模式",
+          "lang": "mouse_le_5",
+          "config": 3,
+          "more_color": null
+        },
+        "5": {
+          "name": "常亮模式",
+          "lang": "mouse_le_2",
+          "config": 9,
+          "more_color": 4
+        }
+      },
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 1,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {},
+      "advance_extra": {
+        "SilentAltitude": false,
+        "UltralowDelay": false
+      }
+    },
+    "0x00710390": {
+      "id": "0x00710390",
+      "name": "YUN陨",
+      "type": "Mouse",
+      "firmware_id": "0x00710390",
+      "firmware_version": "0xE402",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 8
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 16
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 24
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 32
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 48
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {
+        "1": {
+          "name": "关闭灯光",
+          "lang": "mouse_le_1",
+          "config": 0,
+          "more_color": null
+        },
+        "2": {
+          "name": "闪烁模式",
+          "lang": "mouse_le_3",
+          "config": 11,
+          "more_color": null
+        },
+        "3": {
+          "name": "呼吸模式",
+          "lang": "mouse_le_4",
+          "config": 11,
+          "more_color": null
+        },
+        "4": {
+          "name": "霓虹模式",
+          "lang": "mouse_le_5",
+          "config": 3,
+          "more_color": null
+        },
+        "5": {
+          "name": "常亮模式",
+          "lang": "mouse_le_2",
+          "config": 9,
+          "more_color": 4
+        }
+      },
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {
+        "FullColor": false
+      },
+      "advance_extra": {
+        "SilentAltitude": false
+      }
+    },
+    "0x00710036": {
+      "id": "0x00710036",
+      "name": "元创.疾蜂",
+      "type": "Mouse",
+      "firmware_id": "0x00710036",
+      "firmware_version": "0xFC02",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 16
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 32
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 48
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 64
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 96
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {
+        "1": {
+          "name": "关闭灯光",
+          "lang": "mouse_le_1",
+          "config": 0,
+          "more_color": null
+        },
+        "2": {
+          "name": "闪烁模式",
+          "lang": "mouse_le_3",
+          "config": 11,
+          "more_color": null
+        },
+        "3": {
+          "name": "呼吸模式",
+          "lang": "mouse_le_4",
+          "config": 11,
+          "more_color": null
+        },
+        "4": {
+          "name": "霓虹模式",
+          "lang": "mouse_le_5",
+          "config": 3,
+          "more_color": null
+        }
+      },
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {},
+      "advance_extra": {
+        "SilentAltitude": false,
+        "UltralowDelay": false
+      }
+    },
+    "0x00710068": {
+      "id": "0x00710068",
+      "name": "元创.星遂",
+      "type": "Mouse",
+      "firmware_id": "0x00710068",
+      "firmware_version": "0xEF02",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 16
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 32
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 48
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 64
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 96
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {
+        "1": {
+          "name": "关闭灯光",
+          "lang": "mouse_le_1",
+          "config": 0,
+          "more_color": null
+        },
+        "2": {
+          "name": "闪烁模式",
+          "lang": "mouse_le_3",
+          "config": 11,
+          "more_color": null
+        },
+        "3": {
+          "name": "呼吸模式",
+          "lang": "mouse_le_4",
+          "config": 11,
+          "more_color": null
+        },
+        "4": {
+          "name": "霓虹模式",
+          "lang": "mouse_le_5",
+          "config": 3,
+          "more_color": null
+        },
+        "5": {
+          "name": "常亮模式",
+          "lang": "mouse_le_2",
+          "config": 9,
+          "more_color": 4
+        }
+      },
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 3,
+          "Brightness": 3,
+          "Speed": 2,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {},
+      "advance_extra": {
+        "SilentAltitude": false,
+        "UltralowDelay": false
+      }
+    },
+    "0x00710139": {
+      "id": "0x00710139",
+      "name": "元创.赛博",
+      "type": "Mouse",
+      "firmware_id": "0x00710139",
+      "firmware_version": "0xEC02",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 16
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 32
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 48
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 64
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 96
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {
+        "65": {
+          "name": "关闭灯光",
+          "lang": "mouse_le_1",
+          "config": 0,
+          "more_color": null
+        },
+        "1": {
+          "name": "霓虹模式",
+          "lang": "mouse_le_5",
+          "config": 0,
+          "more_color": null
+        }
+      },
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 1,
+          "Brightness": 3,
+          "Speed": 2,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {},
+      "advance_extra": {
+        "SilentAltitude": false,
+        "UltralowDelay": false
+      }
+    },
+    "0x00710150": {
+      "id": "0x00710150",
+      "name": "元创.可鲁",
+      "type": "Mouse",
+      "firmware_id": "0x00710150",
+      "firmware_version": "0xE802",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 16
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 32
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 48
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 64
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 96
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {},
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {
+        "DPILEDEnable": false
+      },
+      "advance_extra": {
+        "SilentAltitude": false,
+        "UltralowDelay": false
+      }
+    },
+    "0x00710462": {
+      "id": "0x00710462",
+      "name": "元创.可鲁 V3",
+      "type": "Mouse",
+      "firmware_id": "0x00710462",
+      "firmware_version": "0xE302",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 16
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 32
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 48
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 64
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 96
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {},
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 4,
+          "Brightness": 3,
+          "Speed": 1,
+          "BLDirection": 0,
+          "Color": 7
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {
+        "DPILEDEnable": false
+      },
+      "advance_extra": {
+        "SilentAltitude": false,
+        "UltralowDelay": false
+      }
+    },
+    "0x00710234": {
+      "id": "0x00710234",
+      "name": "",
+      "type": "Mouse",
+      "firmware_id": "0x00710234",
+      "firmware_version": "0xEB02",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 16
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 32
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 48
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 64
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 96
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {
+        "1": {
+          "name": "关闭灯光",
+          "lang": "mouse_le_1",
+          "config": 0,
+          "more_color": null
+        },
+        "3": {
+          "name": "呼吸模式",
+          "lang": "mouse_le_4",
+          "config": 3,
+          "more_color": null
+        },
+        "5": {
+          "name": "常亮模式",
+          "lang": "mouse_le_2",
+          "config": 1,
+          "more_color": 4
+        }
+      },
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 5,
+          "Brightness": 2,
+          "Speed": 2,
+          "BLDirection": 0,
+          "Color": 6,
+          "MoreColor": "#64dcff"
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {},
+      "advance_extra": {
+        "SilentAltitude": false,
+        "UltralowDelay": false
+      }
+    },
+    "0x00710464": {
+      "id": "0x00710464",
+      "name": "",
+      "type": "Mouse",
+      "firmware_id": "0x00710464",
+      "firmware_version": "0xE702",
+      "sensor": "S205",
+      "dpi_table": [
+        {
+          "level": 1,
+          "dpi": 800,
+          "value": 16
+        },
+        {
+          "level": 2,
+          "dpi": 1600,
+          "value": 32
+        },
+        {
+          "level": 3,
+          "dpi": 2400,
+          "value": 48
+        },
+        {
+          "level": 4,
+          "dpi": 3200,
+          "value": 64
+        },
+        {
+          "level": 5,
+          "dpi": 4800,
+          "value": 96
+        },
+        {
+          "level": 6,
+          "dpi": 12800,
+          "value": 128
+        }
+      ],
+      "led_modes": {
+        "1": {
+          "name": "关闭灯光",
+          "lang": "mouse_le_1",
+          "config": 0,
+          "more_color": null
+        },
+        "3": {
+          "name": "呼吸模式",
+          "lang": "mouse_le_4",
+          "config": 3,
+          "more_color": null
+        },
+        "5": {
+          "name": "常亮模式",
+          "lang": "mouse_le_2",
+          "config": 1,
+          "more_color": 4
+        }
+      },
+      "default_profile": {
+        "dpis": [
+          {
+            "Open": true,
+            "Level": 1,
+            "DPI": 800,
+            "Color": "#ff0000"
+          },
+          {
+            "Open": true,
+            "Level": 2,
+            "DPI": 1600,
+            "Color": "#00ff00"
+          },
+          {
+            "Open": true,
+            "Select": true,
+            "Level": 3,
+            "DPI": 2400,
+            "Color": "#0000ff"
+          },
+          {
+            "Open": true,
+            "Level": 4,
+            "DPI": 3200,
+            "Color": "#ff00ff"
+          },
+          {
+            "Open": true,
+            "Level": 5,
+            "DPI": 4800,
+            "Color": "#ffff00"
+          },
+          {
+            "Open": true,
+            "Level": 6,
+            "DPI": 12800,
+            "Color": "#00ffff"
+          }
+        ],
+        "led": {
+          "BLMode": 5,
+          "Brightness": 2,
+          "Speed": 2,
+          "BLDirection": 0,
+          "Color": 6,
+          "MoreColor": "#64dcff"
+        },
+        "usb_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "wl_reports": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "advance": {
+          "WLDeepSleep": 1,
+          "WLPrimarySleep": 2,
+          "BLEDeepSleep": 1,
+          "BLEPrimarySleep": 2,
+          "SilentAltitude": 1,
+          "UltraLowDelay": false,
+          "UltraLowPower": false,
+          "RippleControl": false,
+          "MoveWakeUp": false
+        }
+      },
+      "dpi_extra": {},
+      "advance_extra": {
+        "SilentAltitude": false,
+        "UltralowDelay": false,
+        "MoveWakeUp": false
+      }
+    }
+  }
+}

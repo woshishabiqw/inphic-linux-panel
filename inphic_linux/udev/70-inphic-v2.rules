@@ -1,0 +1,2 @@
+# INPHIC V2 / YU 2.4G receiver (OM6239), vendor HID collection 0xff0f/0x0e
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="32c2", ATTRS{idProduct}=="0027", MODE="0660", GROUP="input", TAG+="uaccess"

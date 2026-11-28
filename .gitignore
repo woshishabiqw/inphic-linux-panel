@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# Local/generated diagnostics
+test-report.txt
+*.log
+.pytest_cache/
+.venv/
+venv/
+
+# Original proprietary Windows installer (kept only in the working copy)
+/INPHIC YU_SetupV2.2.11.exe

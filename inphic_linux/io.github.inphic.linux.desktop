@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=INPHIC 控制面板
+Name[en]=INPHIC Control Panel
+Comment=配置 INPHIC V2 系列鼠标的 DPI、轮询率、按键绑定和高级选项
+Comment[en]=Configure DPI, polling rate, button bindings and advanced options for INPHIC V2 mice
+Exec=inphic-linux-gui
+TryExec=inphic-linux-gui
+Icon=io.github.inphic.linux
+Terminal=false
+Categories=Utility;
+Keywords=mouse;gaming;inphic;dpi;hid;
+StartupNotify=true
+StartupWMClass=io.github.inphic.linux
